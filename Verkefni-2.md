@@ -16,8 +16,8 @@ sleep(1) # Sleep for 1 second
 tók ekki myndband af ljósinu
 en gerði það
 
-2. 
-
+2. PIR hreyfiskynjarinn (4%)
+Notaðu PIR hreyfisyknjara til að kveikja á LED.
 ```
 python -c “import picamera”
 python3 -c “import picamera”
