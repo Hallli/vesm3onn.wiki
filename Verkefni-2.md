@@ -33,3 +33,5 @@ sleep(2)
 camera.capture( ‘image.jpg’ )
 ```
 ![mynd](https://maker.pro/storage/QhzKzlR/QhzKzlRqaYmo7rKdyYdXGT6MhAoyt7FNhIHeathk.png)
+
+covid -
