@@ -1,3 +1,5 @@
+# atti alveg erfitt með þetta verkefni væri ekki a moti þvi að fa lengdan skilafrest og halda afram og reeyna fa besta einkunina sem eg get 
+
 /*
 
 Simple HTTP get webclient test */
