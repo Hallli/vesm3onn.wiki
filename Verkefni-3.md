@@ -5,6 +5,40 @@ respberry pi er tölva með stýrirkerfi og öllu meðan arduino er microconstro
 
 þegar þú notar matrix borð þá geturu tengt arduino til að prenta á matrix og svo raspberry pi tengt i arduino til að segja hvað á að displayaa
 
+3.2 
+
+gerði upp i skola.
+
+import serial
+import RPi.GPIO as GPIO
+import time
+
+ser=serial.Serial("/dev/ttyACM0",9600)  #change ACM number as found from ls /dev/tty/ACM*
+ser.baudrate=9600
+def blink(pin):
+
+
+GPIO.output(pin,GPIO.HIGH)  
+time.sleep(1)  
+GPIO.output(pin,GPIO.LOW)  
+time.sleep(1)  
+return
+
+GPIO.setmode(GPIO.BOARD)
+GPIO.setup(11, GPIO.OUT)
+while True:
+
+read_ser=ser.readline()
+print(read_ser)
+if(read_ser=="Hello From Arduino!"):
+    while True:
+        read_ser=ser.readline()
+        msg = read_ser.decode('utf-8') # To convert byte strings to Unicode, líka hægt að nota bytes.decode(read_ser)
+        print(msg) 
+        if(msg.strip()=="Hello From Arduino!"):
+        blink(11)
+blink(11)
+
 covid
 
 er með video af 3.9
