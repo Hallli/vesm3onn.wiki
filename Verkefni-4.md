@@ -1,5 +1,12 @@
-# atti alveg erfitt með þetta verkefni væri ekki a moti þvi að fa lengdan skilafrest og halda afram og reeyna fa besta einkunina sem eg get 
+myndbönd 
+https://www.youtube.com/watch?v=GPpklfnjneY
 
+https://www.youtube.com/watch?v=UXrQrbj1CFs
+
+https://www.youtube.com/watch?v=ZjUDhYmXdHY
+
+https://www.youtube.com/watch?v=e0aEfs2njPw
+vann með stebba
 /*
 
 Simple HTTP get webclient test */
