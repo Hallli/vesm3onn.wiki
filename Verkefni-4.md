@@ -7,9 +7,9 @@ https://www.youtube.com/watch?v=ZjUDhYmXdHY
 
 https://www.youtube.com/watch?v=e0aEfs2njPw
 vann með stebba
-/*
 
-Simple HTTP get webclient test */
+
+/* Simple HTTP get webclient test */
 #include <ESP8266WiFi.h>
 
 const char* ssid = "yourssid"; const char* password = "yourpassword";
