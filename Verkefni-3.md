@@ -100,6 +100,8 @@ ser.write(str.encode('5'))
 ser.write(str.encode('6'))
 ```
 3.4
+myndband 
+[myndbandið](https://streamable.com/68j5hl)
 ```
 from bluedot import BlueDot
 from signal import pause
@@ -112,11 +114,12 @@ bd.when_pressed = say_hello
 
 pause()
 ```
-myndband 
-[myndbandið](https://streamable.com/68j5hl)
+
 
 
 3.5
+myndband
+[myndbandið](https://streamable.com/gsuwh3)
 ```
 from gpiozero import LED, Button
 
@@ -146,8 +149,8 @@ bd2.when_pressed = bd2_pressed
 
 pause()
 ```
-myndband
-[myndbandið](https://streamable.com/gsuwh3)
+
+
 3.6
 ```
 from bluedot import BlueDot
