@@ -113,9 +113,9 @@ bd.when_pressed = say_hello
 pause()
 ```
 myndband 
-```
-https://streamable.com/68j5hl
-```
+[myndbandið](https://streamable.com/68j5hl)
+
+
 3.5
 ```
 from gpiozero import LED, Button
