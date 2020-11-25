@@ -146,6 +146,8 @@ bd2.when_pressed = bd2_pressed
 
 pause()
 ```
+myndband
+[myndbandið](https://streamable.com/gsuwh3)
 3.6
 ```
 from bluedot import BlueDot
