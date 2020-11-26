@@ -23,7 +23,7 @@ from Adafruit_IO import *
 # Set to your Adafruit IO key.
 # Remember, your key is a secret,
 # so make sure not to publish it when you publish this code!
-ADAFRUIT_IO_KEY = 'aio_rSmx24YrTDDlmQsbHtMAD2iBDY4S'
+ADAFRUIT_IO_KEY = 'aio_wcDP36Crodlsg0Zd8uUd8MMh5KcR'
  
 # Set to your Adafruit IO username.
 # (go to https://accounts.adafruit.com to find your username)
@@ -86,7 +86,7 @@ from Adafruit_IO import *
 # Set to your Adafruit IO key.
 # Remember, your key is a secret,
 # so make sure not to publish it when you publish this code!
-ADAFRUIT_IO_KEY = 'aio_rSmx24YrTDDlmQsbHtMAD2iBDY4S'
+ADAFRUIT_IO_KEY = 'aio_wcDP36Crodlsg0Zd8uUd8MMh5KcR'
 
 # Set to your Adafruit IO username.
 # (go to https://accounts.adafruit.com to find your username)
@@ -132,7 +132,7 @@ import serial
 
 from Adafruit_IO import Client, Feed, RequestError
 
-ADAFRUIT_IO_KEY = 'aio_rSmx24YrTDDlmQsbHtMAD2iBDY4S'
+ADAFRUIT_IO_KEY = 'aio_wcDP36Crodlsg0Zd8uUd8MMh5KcR'
 ADAFRUIT_IO_USERNAME = 'Hallli'
 aio = Client(ADAFRUIT_IO_USERNAME, ADAFRUIT_IO_KEY)
 
