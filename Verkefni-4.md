@@ -1,12 +1,4 @@
-myndbönd 
-https://www.youtube.com/watch?v=GPpklfnjneY
-
-
-https://www.youtube.com/watch?v=ZjUDhYmXdHY
-
-
 vann með stebba
-
 
 4.1
 https://www.youtube.com/watch?v=UXrQrbj1CFs
@@ -35,7 +27,7 @@ ADAFRUIT_IO_KEY = 'aio_rSmx24YrTDDlmQsbHtMAD2iBDY4S'
  
 # Set to your Adafruit IO username.
 # (go to https://accounts.adafruit.com to find your username)
-ADAFRUIT_IO_USERNAME = 'einsiful'
+ADAFRUIT_IO_USERNAME = 'Stebbio3'
  
 # Create an instance of the REST client.
 aio = Client(ADAFRUIT_IO_USERNAME, ADAFRUIT_IO_KEY)
@@ -65,7 +57,13 @@ finally:
 ```
 Verkefni 4.2
 
+https://www.youtube.com/watch?v=GPpklfnjneY
+
+
+
 Verkefni 4.3
+
+https://www.youtube.com/watch?v=ZjUDhYmXdHY
 
 Verkefni 4.4
 https://www.youtube.com/watch?v=e0aEfs2njPw
