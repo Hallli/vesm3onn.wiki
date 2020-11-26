@@ -124,3 +124,29 @@ while True:
     time.sleep(0.75)
 
 ```
+Verkefni 4.5
+
+import time
+
+import serial
+
+from Adafruit_IO import Client, Feed, RequestError
+
+ADAFRUIT_IO_KEY = 'aio_rSmx24YrTDDlmQsbHtMAD2iBDY4S'
+ADAFRUIT_IO_USERNAME = 'Hallli'
+aio = Client(ADAFRUIT_IO_USERNAME, ADAFRUIT_IO_KEY)
+
+try:
+    analog = aio.feeds('analog')
+except RequestError: 
+    feed = Feed(name='analog')
+    analog = aio.create_feed(feed)
+
+ser = serial.Serial('/dev/ttyACM0', 9600)
+
+while True:
+    readvalue = ser.readline()
+    value = readvalue.decode('utf-8')
+    print("Analog data ->",value)
+    aio.send(analog.key, value)
+    time.sleep(0.75)
