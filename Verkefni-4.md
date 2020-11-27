@@ -125,7 +125,8 @@ while True:
 
 ```
 Verkefni 4.5
-
+https://streamable.com/u0t8vz
+```
 import time
 
 import serial
@@ -150,3 +151,4 @@ while True:
     print("Analog data ->",value)
     aio.send(analog.key, value)
     time.sleep(0.75)
+```
