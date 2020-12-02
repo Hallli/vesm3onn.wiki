@@ -59,11 +59,95 @@ Verkefni 4.2
 
 https://www.youtube.com/watch?v=GPpklfnjneY
 
+```
+import RPi.GPIO as GPIO
 
+from time import sleep
+
+GPIO.setwarnings(False)
+GPIO.setmode(GPIO.BOARD, initial=GPIO.LOW)
+GPIO.setup(10, GPIO.OUT, initial=GPIO.LOW)
+GPIO.setup(5, GPIO.OUT, initial=GPIO.LOW)
+GPIO.setup(7, GPIO.OUT, initial=GPIO.LOW)
+
+while True:
+    sleep(3)
+    GPIO.output(5, GPIO.HIGH)
+    sleep(1)
+    GPIO.output(5, GPIO.LOW)
+    sleep(1)
+    GPIO.output(10, GPIO.HIGH)
+    sleep(1)
+    GPIO.output(10, GPIO.LOW)
+    sleep(1)
+    GPIO.output(7, GPIO.HIGH)
+    sleep(1)
+    GPIO.output(7, GPIO.LOW)
+    sleep(1)
+    GPIO.output(5, GPIO.HIGH)
+    sleep(0.5)
+    GPIO.output(10, GPIO.HIGH)
+    sleep(0.5)
+    GPIO.output(7, GPIO.LOW)
+    sleep(5)
+    GPIO.output(5, GPIO.HIGH)
+    sleep(0.5)
+    GPIO.output(10, GPIO.HIGH)
+    sleep(0.5)
+    GPIO.output(7, GPIO.HIGH)
+    sleep(3)
+    for x in range(10):
+        GPIO.output(5, GPIO.HIGH)
+	sleep(0.1)
+        GPIO.output(10, GPIO.HIGH)
+	sleep(0.1)
+        GPIO.output(7, GPIO.HIGH)
+	sleep(0.1)
+        GPIO.output(5, GPIO.LOW)
+	sleep(0.1)
+        GPIO.output(10, GPIO.LOW)
+	sleep(0.1)
+        GPIO.output(7, GPIO.LOW)
+	sleep(0.1)
+```
 
 Verkefni 4.3
 
 https://www.youtube.com/watch?v=ZjUDhYmXdHY
+
+```
+import RPi.GPIO as GPIO
+from Adafruit_IO import Client, Feed, Read
+import time
+import digitalio
+import board
+
+ADAFRUIT_IO_KEY = "aio_lTvE319GEUzjHYzXIuUd8MMh5KcR"
+
+ADAFRUIT_IO_USERNAME = 'Stebbio3'
+
+aio = Client(ADAFRUIT_IO_USERNAME, ADAFRUIT_IO_KEY)
+
+try:
+    type = aio.feeds('type')
+except RequestError:
+    feed = Feed(name='type')
+    type = aio.create_feed(feed)
+
+takki = digitalio.DigitalInOut(board, D12)
+takki.direction = digitalio.Direction.INPUT
+takki.pull = digitalio.Pull.UP
+
+
+while True:
+    if not takki, value:
+	aio.send(type.key, skilabod)
+    else:
+	aio.send(type.key, 5)
+
+    time.sleep(1)
+```
+
 
 Verkefni 4.4
 https://www.youtube.com/watch?v=e0aEfs2njPw
